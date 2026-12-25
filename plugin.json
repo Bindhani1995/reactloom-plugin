@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "reactloom",
+  "version": "1.3.2",
+  "description": "Search ReactLoom components, blocks and coding rules for accessible React apps.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ReactLoom",
+        "shortDescription": "Find React components and copy working examples.",
+        "longDescription": "Search accessible React components, check imports and styles, and get TypeScript source for application screens.",
+        "developerName": "ReactLoom UI contributors",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://www.reactloom.dev/docs/mcp",
+        "defaultPrompt": [
+          "Use ReactLoom to build an orders grid with Excel export.",
+          "Find a ReactLoom dashboard block and show its TypeScript source.",
+          "Show me how to add ReactLoom chat to a Next.js app."
+        ],
+        "brandColor": "#2850D4"
+      }
+    }
+  }
+}

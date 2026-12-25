@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reactloom": {
+      "type": "http",
+      "url": "https://www.reactloom.dev/api/mcp"
+    }
+  }
+}

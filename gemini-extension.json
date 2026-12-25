@@ -1,0 +1,11 @@
+{
+  "name": "reactloom",
+  "version": "1.3.2",
+  "description": "ReactLoom components, blocks, icons, theming and coding rules for Gemini CLI.",
+  "mcpServers": {
+    "reactloom": {
+      "httpUrl": "https://www.reactloom.dev/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
