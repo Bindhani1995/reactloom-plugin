@@ -15,7 +15,5 @@
     "accessibility",
     "design-system",
     "mcp"
-  ],
-  "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.reactloom.dev/docs/privacy"
+  ]
 }
