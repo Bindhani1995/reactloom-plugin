@@ -53,8 +53,7 @@ export function App({ children }: { children: React.ReactNode }) {
 }
 ```
 
-If a package you need isn't in the project's `package.json`, tell the user which one and let them
-decide whether to add it.
+If the project doesn't have a package you need, tell the user which one and let them decide.
 
 ## Rules
 
