@@ -1,7 +1,5 @@
 # ReactLoom plugin
 
-![ReactLoom logo](assets/logo.png)
-
 Build accessible React UI with [ReactLoom](https://www.reactloom.dev), a free, MIT-licensed component library. This plugin gives your coding assistant two things:
 
 - **The ReactLoom MCP server**, which looks up components, blocks, icons, hooks, theme setup and block source code.

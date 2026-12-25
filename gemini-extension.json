@@ -1,6 +1,6 @@
 {
   "name": "reactloom",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "description": "ReactLoom components, blocks, icons, theming and coding rules for Gemini CLI.",
   "mcpServers": {
     "reactloom": {
