@@ -1,6 +1,6 @@
 ---
 name: reactloom
-description: Build React UI with ReactLoom (accessible components, DataGrid, charts, dates, AI chat, blocks). Use when the project depends on @reactloom/* packages, or when the user asks to use ReactLoom.
+description: Build React UI with ReactLoom (accessible components, DataGrid, charts, dates, AI chat, blocks). Use when the project already uses ReactLoom, or when the user asks to use ReactLoom.
 license: MIT
 ---
 
@@ -17,9 +17,9 @@ components. This guide covers writing UI with it, in projects that use it or whe
 - Never invent props. If a prop isn't in the component's TypeScript types, compose with the parts the
   component exposes, or tell the user what is missing.
 
-## Packages
+## Where things live
 
-| Need | Package |
+| Need | Import from |
 |---|---|
 | Buttons, forms, dialogs, menus, tabs, tables, toasts, layout, hooks | `@reactloom/ui` |
 | Tokens, themes, `createTheme`, `ThemeProvider` | `@reactloom/theme` |
@@ -37,23 +37,12 @@ components. This guide covers writing UI with it, in projects that use it or whe
 | Icons | `@reactloom/icons` |
 | Translated component messages (15 languages) | `@reactloom/locales` |
 
-## Setup
+## Theme and styles
 
-```tsx
-// Once, at the app root. Order matters: theme first, then each package's styles.
-import '@reactloom/theme/theme.css';
-import '@reactloom/ui/styles.css';
-import '@reactloom/data-grid/styles.css'; // one line per extra package you use
-import { ThemeProvider, createTheme } from '@reactloom/theme';
+Call `get_theme_setup` for the current code. Order matters: the theme stylesheet comes first, then
+the stylesheet of each part of ReactLoom the app uses. Do this once, at the app root.
 
-const brand = createTheme({ name: 'brand' });
-
-export function App({ children }: { children: React.ReactNode }) {
-  return <ThemeProvider theme={brand}>{children}</ThemeProvider>;
-}
-```
-
-If the project doesn't have a package you need, tell the user which one and let them decide.
+If something you need isn't available in the project, stop and tell the user.
 
 ## Rules
 
