@@ -3,15 +3,15 @@
 Build accessible React UI with [ReactLoom](https://www.reactloom.dev), a free, MIT-licensed component library. This plugin gives your coding assistant two things:
 
 - **The ReactLoom MCP server**, which looks up components, blocks, icons, hooks, theme setup and block source code.
-- **A skill** with ReactLoom's rules for packages, setup, accessibility, theming, right-to-left layouts, forms and AI chat.
+- **A skill** with ReactLoom's rules for accessibility, theming, right-to-left layouts, forms and AI chat.
 
 ## Try it
 
 - "Use ReactLoom to build an orders grid with Excel export."
 - "Find a ReactLoom dashboard block and show its TypeScript source."
-- "Show me how to add ReactLoom chat to a Next.js app."
+- "Build a ReactLoom chat screen in a Next.js app."
 
-## Setup
+## Account
 
 No account or key is needed. See the [documentation](https://www.reactloom.dev/docs/mcp).
 
