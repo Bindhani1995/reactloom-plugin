@@ -1,6 +1,6 @@
 {
   "name": "reactloom",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Build accessible React UI with ReactLoom: the ReactLoom MCP server (components, blocks, icons, hooks, theming, registry source) and a skill with the library's coding rules.",
   "author": {
     "name": "ReactLoom UI contributors",

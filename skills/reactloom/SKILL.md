@@ -1,23 +1,21 @@
 ---
 name: reactloom
-description: Build React UI with ReactLoom (accessible components, DataGrid, charts, dates, AI chat, blocks). Use when the project depends on @reactloom/* packages, or when the user asks for React components, forms, tables, dashboards, theming or an AI chat interface with ReactLoom.
+description: Build React UI with ReactLoom (accessible components, DataGrid, charts, dates, AI chat, blocks). Use when the project depends on @reactloom/* packages, or when the user asks to use ReactLoom.
 license: MIT
 ---
 
 # ReactLoom
 
-This project uses [ReactLoom](https://www.reactloom.dev), a free, MIT-licensed set of accessible
-React 18 and 19 components. When you write UI code here, prefer ReactLoom over hand-rolled
-components or another UI library.
+[ReactLoom](https://www.reactloom.dev) is a free, MIT-licensed set of accessible React 18 and 19
+components. This guide covers writing UI with it, in projects that use it or when the user asks for it.
 
 ## Look things up, don't guess
 
-- If the `reactloom` MCP server is connected, call `list_components` / `get_component` before
-  using a component, `list_blocks` / `get_block` for whole screens, `list_icons` for icons and
-  `get_theme_setup` for theming. They return the real package, import and stylesheet.
-- Otherwise read <https://www.reactloom.dev/llms.txt> and the component's page under
-  `https://www.reactloom.dev/components/<slug>`.
-- Never invent props. If a prop isn't in the docs, compose with the parts the component exposes.
+- The `reactloom` MCP server has the current catalog: `list_components` and `get_component` for
+  components, `list_blocks` and `get_block` for whole screens, `list_icons` for icons and
+  `get_theme_setup` for theming. They return the package, import and stylesheet.
+- Never invent props. If a prop isn't in the component's TypeScript types, compose with the parts the
+  component exposes, or tell the user what is missing.
 
 ## Packages
 
@@ -55,9 +53,8 @@ export function App({ children }: { children: React.ReactNode }) {
 }
 ```
 
-Install with `pnpm add @reactloom/ui @reactloom/theme` plus the packages you need.
-`npx @reactloom/cli init` writes a brand theme, `npx @reactloom/cli add <name>` copies a
-component or block into the project as source.
+If a package you need isn't in the project's `package.json`, tell the user which one and let them
+decide whether to add it.
 
 ## Rules
 
@@ -82,5 +79,3 @@ component or block into the project as source.
   `aiPromptInputProps(useChat())` for Send and Stop.
 - **Forms**: `useForm` from `@reactloom/forms` with `zodValidator(schema)` /
   `valibotValidator(schema)`; it moves focus to the first error on submit.
-- **Migrating** from MUI or Ant Design: `npx @reactloom/cli migrate mui|antd src`, then fix the
-  `TODO(reactloom)` notes it leaves.

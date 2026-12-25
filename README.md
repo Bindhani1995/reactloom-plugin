@@ -15,23 +15,15 @@ It works with Claude Code, Cursor and Gemini CLI.
 - "Find a ReactLoom dashboard block and show its TypeScript source."
 - "Show me how to add ReactLoom chat to a Next.js app."
 
-## Install
+## Setup
 
-Gemini CLI:
-
-```bash
-gemini extensions install https://github.com/Bindhani1995/reactloom-plugin
-```
-
-For Claude Code, Cursor, VS Code, Codex and other tools, see the [setup guide](https://www.reactloom.dev/docs/mcp).
+See the [setup guide](https://www.reactloom.dev/docs/mcp) for each supported tool.
 
 ## What it connects to
 
-The plugin runs no code on your machine. It connects to one server, `https://www.reactloom.dev/api/mcp`, over HTTPS. The server is public, needs no account and every tool is read-only.
+The plugin runs no code on your machine, installs no packages and changes no settings. It connects to one server, `https://www.reactloom.dev/api/mcp`, over HTTPS. The server is public, needs no account and every tool is read-only.
 
 When your assistant calls a tool, the tool's arguments, such as search text, are sent to that server. They are used to answer the request and are not logged or stored. Your IP address is used only for rate limiting. Keep private data out of requests. See the [privacy policy](https://www.reactloom.dev/docs/privacy).
-
-To keep lookups on your machine, use the local server instead: `npx -y @reactloom/mcp`.
 
 ## Tools
 
