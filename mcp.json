@@ -3,14 +3,7 @@
   "mcpServers": {
     "reactloom": {
       "type": "streamable-http",
-      "url": "https://www.reactloom.dev/api/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "none"
-          }
-        }
-      }
+      "url": "https://www.reactloom.dev/api/mcp"
     }
   }
 }
